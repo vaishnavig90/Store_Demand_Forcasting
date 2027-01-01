@@ -1,4 +1,5 @@
 Store Demand Forecasting and Inventory Optimization
+
 1. Project Overview
 This project focuses on predicting future product demand using historical sales data. The main purpose is to help warehouses decide how much stock should be supplied to each store for the next 30 days.
 
@@ -151,6 +152,7 @@ Total	9,045	908	1,805	8,148
 12. Conclusion
 This project helped me understand the complete process of time series forecasting, from data preprocessing and feature engineering to model evaluation and inventory planning.
 I gained practical experience in statistical forecasting, machine learning, deep learning and hyperparameter tuning. The project also demonstrates how forecasting results can support real-world business decisions and inventory management.
+
 Author
 Vaishnavi Gade
 PGCP – Big Data Analytics | C-DAC
