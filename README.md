@@ -1,10 +1,12 @@
 # Store Demand Forecasting and Inventory Optimization
 
 1. Project Overview
+   
 This project focuses on predicting future product demand using historical sales data. The main purpose is to help warehouses decide how much stock should be supplied to each store for the next 30 days.
 
 I implemented statistical, machine learning and deep learning models to compare their performance and identify the best model for demand forecasting.
 2. Business Problem
+
 Warehouses face two major problems while managing inventory.
 - Overstocking: Excess inventory increases storage and maintenance costs.
 - Understocking: Insufficient inventory leads to lost sales and customer dissatisfaction.
@@ -19,19 +21,18 @@ This project helps businesses make better inventory decisions using data-driven 
 - Provide business recommendations for inventory management.
 
 4. Technologies Used
-Technology	Purpose
-Python	Programming
-Pandas	Data cleaning and manipulation
-NumPy	Numerical calculations
-Matplotlib	Data visualization
-Seaborn	Statistical visualization
-Scikit-learn	Machine learning and evaluation
+Technology	
+Python	
+Pandas	
+NumPy	
+Matplotlib	
+Seaborn	
+Scikit-learn	
 Statsmodels	ARIMA forecasting
 TensorFlow and Keras	LSTM and GRU
-VS Code	Development environment
-Jupyter Notebook	Model development and analysis
-Git and GitHub	Version control
-5. Project Implementation
+
+6. Project Implementation
+
 Phase 1 — Data Preprocessing and Exploratory Data Analysis
 File: 01_Data_Preprocessing.ipynb
 
@@ -54,6 +55,7 @@ Training	All historical data except the last 60 days
 Validation	Next 30 days for hyperparameter tuning
 Testing	Final 30 days for performance evaluation
 Chronological splitting was used to prevent future information from entering model training.
+
 Phase 2 — Model Building and Hyperparameter Tuning
 File: 02_Model_Building.ipynb
 
@@ -77,6 +79,7 @@ Applied MinMaxScaler to normalize historical sales data. Created sequences using
 Different numbers of LSTM units and training epochs were tested.
 5. GRU
 Implemented GRU using the same sequence preparation approach as LSTM. Compared its forecasting performance with the other models.
+
 Phase 3 — Model Evaluation and Demand Forecasting
 File: 03_Evaluation_and_Forecasting.ipynb
 
@@ -155,4 +158,5 @@ I gained practical experience in statistical forecasting, machine learning, deep
 
 Author
 Vaishnavi Gade
+
 PGCP – Big Data Analytics | C-DAC
