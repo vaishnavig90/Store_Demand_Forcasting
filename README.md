@@ -1,4 +1,4 @@
-Store Demand Forecasting and Inventory Optimization
+# Store Demand Forecasting and Inventory Optimization
 
 1. Project Overview
 This project focuses on predicting future product demand using historical sales data. The main purpose is to help warehouses decide how much stock should be supplied to each store for the next 30 days.
